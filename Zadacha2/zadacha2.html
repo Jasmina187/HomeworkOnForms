@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escape Room</title>
+</head>
+<body>
+
+  <div>
+      <form>
+          <label for="topic" class="inline-label">*First time playing Escape Room?</label>
+          <select id="topic" name="topic" class="inline-select">
+              <option selected="selected" disabled="disabled">Select an option</option>
+              <option value="yes">Yes</option>
+              <option value="no">No</option>
+          </select>
+          <br />
+          <fieldset style="padding-left: 50px;">
+              <div>
+                  <label>*Which game you played?</label>
+                  </div>
+                  <div>
+                      <div>
+                          <input type="checkbox" id="exodus" name="game" value="Exodus">
+                          <label for="exodus">Exodus</label>
+                      </div>
+                      <div>
+                          <input type="checkbox" id="alcatraz" name="game" value="Alcatraz">
+                          <label for="alcatraz">Alcatraz</label>
+                      </div>
+                      <div>
+                          <input type="checkbox" id="aokigahara" name="game" value="Aokigahara">
+                          <label for="aokigahara">Aokigahara</label>
+                      </div>
+                      <div>
+                          <input type="checkbox" id="mausoleum" name="game" value="Mausoleum">
+                          <label for="mausoleum">Mausoleum</label>
+                      </div>
+                      <div>
+                          <input type="checkbox" id="castiglione" name="game" value="Castiglione">
+                          <label for="castiglione">Castiglione</label>
+                      </div>
+                  </div>
+          </fieldset>
+
+          <fieldset style="padding-left: 50px;">
+              <p>Will you recommend the game to your friends?</p>
+              <div>
+                  <input type="radio" id="yes" name="recommend" value="yes">
+                  <label for="yes">Yes</label><br>
+
+                  <input type="radio" id="maybe" name="recommend" value="maybe">
+                  <label for="maybe">Maybe</label><br>
+
+                  <input type="radio" id="no" name="recommend" value="no">
+                  <label for="no">No</label>
+              </div>
+          </fieldset>
+          <fieldset>
+              <label for="comments"><h1><b>Any comments or suggestions?</b></h1></label><br>
+              <textarea id="comments" name="comments" rows="4" cols="20" placeholder="Enter your comment here..."></textarea><br><br>
+              <button type="submit">Submit</button>
+          </fieldset>
+      </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма за обратна връзка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <form>
+        <p>Let us know how we can improve our service</p>
+        Name: <input type="text" name="name"><br><br>
+        Email: <input type="text" name="email"><br><br>
+        <label>Date of birth:</label>
+        <input type="date" id="birthday" name="birthday"><br><br>
+        Handphone:<input type="text" name="handphone" placeholder="Phone Number"><br/>
+
+        <p>Will you recommend the game to your friends?</p>
+        <div class="radio-options">
+            <input type="radio" name="recommend" >
+            <label for="yes">Yes</label><br>
+            <input type="radio" name="recommend" >
+            <label for="maybe">Maybe</label><br>
+            <input type="radio" name="recommend">
+            <label for="no">No</label>
+        </div>
+        <br><br> <button type="submit">Submit</button><br><br>
+    </form>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поръчка на пица</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <form>
+            <div class="section">
+                <label>Вашите данни</label>
+            </div>
+
+            <div class="userinfo">
+                <div class="field">
+                    <label for="name">Име:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <div class="field">
+                    <label for="email">Имейл:</label>
+                    <input type="text" id="email" name="email">
+                </div>
+            </div>
+
+            <div class="pizzainfo">
+                <div><label>Изберете пица:</label></div>
+
+                <div class="field">
+                    <input type="radio" id="margarita" name="pizza" value="8">
+                    <label for="margarita">Маргарита (8 лв)</label>
+                </div>
+
+                <div class="field">
+                    <input type="radio" id="pepperoni" name="pizza" value="10">
+                    <label for="pepperoni">Пеперони (10 лв)</label>
+                </div>
+                
+                <div class="field">
+                    <input type="radio" id="vegetarian" name="pizza" value="9">
+                    <label for="vegetarian">Вегетарианска (9 лв)</label>
+                </div>
+            </div>
+
+            <div class="section">
+                <label for="pizzaSize">Размер на пицата</label>
+                <select id="pizzaSize">
+                    <option value="0">Малка - +0 лв</option>
+                    <option value="2">Средна - +2 лв</option>
+                    <option value="4">Голяма - +4 лв</option>
+                </select>
+            </div>
+
+            <div class="section">
+                <label for="countOfPizzas">Брой пици</label>
+                <input type="number" id="countOfPizzas" name="countOfPizzas" placeholder="1">
+            </div>
+
+            <div class="section">
+                <input type="submit" value="Изчисли цена">
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

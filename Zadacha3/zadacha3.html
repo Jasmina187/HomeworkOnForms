@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+    <title>OrderForm</title>
+</head>
+<body>
+    <form> 
+      <fieldset>
+        <legend>Your details</legend> 
+        <ol> 
+          <li>Name <input type="text" name="name" placeholder="First and last name"><br/></li>
+          <li>Email <input type="text" name="email" placeholder="example@domain.com"><br/></li>
+          <li>Phone <input type="text" name="phone" placeholder="Eg. +447500000000"><br/></li>
+        </ol>
+      </fieldset>
+    </form>
+<form> 
+<fieldset>
+     <legend>Delivery address</legend>
+     <ol>
+      <li>Address <textarea placeholder="" rows="5" cols="20" ></textarea></br></li>
+      <li>Post code <input type="text" name="post code" ><br/></li>
+      <li>Country <input type="text" name="country"><br/></li>
+     </ol>
+</form>
+</fieldset>
+
+<form>
+    <fieldset>
+        <legend>Card details</legend>
+        <ol>
+          <li>
+      <fieldset> <legend>Card type</legend>
+       
+        <ol>
+          <li><input type="radio" name="visa"/>VISA<br/></li>
+          <li><input type="radio" name="amex"/>AmEx<br/></li>
+          <li><input type="radio" name="mastercard"/>MasterCard<br/></li>
+       </ol>
+    </fieldset>
+  </li>
+       <li>Card number <input type="text" name="card number" ><br/></li>
+       <li>Security code <input type="text" name="security code" ><br/></li>
+       <li>Name on card<input type="text" name="name on card" placeholder="Exact name as on the card"><br/></li>
+        </ol>
+    </fieldset>
+</form>
+
+
+<form> 
+<fieldset>
+    <button class="button" type="buy it">Buy it!</button>
+</fieldset>
+</form>
+
+</body>
+</html>
